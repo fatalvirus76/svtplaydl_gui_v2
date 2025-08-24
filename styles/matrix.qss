@@ -1,0 +1,46 @@
+/* styles/matrix.qss */
+QWidget {
+    background-color: #000000;
+    color: #00FF41;
+    font-family: "Courier New", monospace;
+    border: 1px solid #00FF41;
+}
+
+QTabWidget::pane, QTableWidget, QHeaderView::section {
+    border-color: #00FF41;
+}
+
+QTabBar::tab {
+    background: #0D0D0D;
+    border: 1px solid #00FF41;
+    padding: 8px;
+    border-bottom: none;
+}
+
+QTabBar::tab:selected {
+    background: #1A1A1A;
+    color: #39FF14;
+}
+
+QPushButton, QLineEdit, QComboBox {
+    background-color: #0D0D0D;
+    border: 1px solid #00FF41;
+    padding: 5px;
+    color: #00FF41;
+}
+
+QPushButton:hover {
+    background-color: #1A1A1A;
+    color: #39FF14;
+}
+
+QCheckBox::indicator {
+    border: 1px solid #00FF41;
+    width: 13px;
+    height: 13px;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #00FF41;
+}
+

@@ -1,0 +1,41 @@
+/* styles/synthwave.qss */
+QWidget {
+    background-color: #2E1A47;
+    color: #FDFD96;
+    font-family: "Lucida Console", Monaco, monospace;
+}
+
+QTabWidget::pane {
+    border-top: 2px solid #FF6AD5;
+}
+
+QTabBar::tab {
+    background: #4A2A69;
+    border: 1px solid #FF6AD5;
+    padding: 8px;
+    color: #00E5E5;
+}
+
+QTabBar::tab:selected {
+    background: #2E1A47;
+    color: #FDFD96;
+}
+
+QTableWidget, QHeaderView::section {
+    background-color: #4A2A69;
+    border: 1px solid #FF6AD5;
+    gridline-color: #FF6AD5;
+}
+
+QPushButton, QLineEdit, QComboBox {
+    background-color: #4A2A69;
+    border: 2px solid #00E5E5;
+    padding: 5px;
+    color: #FDFD96;
+    border-radius: 0;
+}
+
+QPushButton:hover {
+    background-color: #5F378B;
+    color: #FFFFFF;
+}
